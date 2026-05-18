@@ -82,8 +82,14 @@ GEMINI_API_KEY=AIza...tu_clave_real...
 
 ### Paso 2 — Crear el entorno virtual
 
+Opción 1: si el comando es `python`:
 ```bash
 python -m venv .venv
+```
+
+Opción 2: si el comando es `py` (Windows):
+```bash
+py -m venv .venv
 ```
 
 En macOS/Linux, si el comando es `python3`:
@@ -105,8 +111,13 @@ Tras activar, el prompt suele mostrar `(.venv)` al inicio.
 
 **Comprobar** que usas el Python del proyecto:
 
+Opción 1: si el comando es `python`:
 ```bash
 python -c "import sys; print(sys.executable)"
+```
+Opción 2: si el comando es `py` (Windows):
+```bash
+py -c "import sys; print(sys.executable)"
 ```
 
 La ruta debe incluir `ejemplo_proyecto_entornos_virtuales` y `.venv`.
